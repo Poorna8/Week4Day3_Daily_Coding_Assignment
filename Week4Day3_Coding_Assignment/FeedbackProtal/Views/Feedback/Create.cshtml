@@ -1,0 +1,35 @@
+﻿@model FeedbackProtal.Models.Feedback
+@using FeedbackProtal.Helpers
+
+<h2>Submit Feedback</h2>
+
+@using (Html.BeginForm("Create", "Feedback", FormMethod.Post))
+{
+    <div>
+        <label>Name</label>
+        @Html.StyledInput("Name", "Enter your name", "form-control")
+    </div>
+
+    <div>
+        <label>Email</label>
+        @Html.StyledInput("Email", "Enter your email", "form-control")
+    </div>
+
+    <div>
+        @Html.LabelFor(m => m.Rating)
+        @Html.DropDownListFor(m => m.Rating,
+            new SelectList(Enumerable.Range(1,5)), "Select Rating",
+            new { @class = "form-control", @id = "ratingDropdown"  })
+    </div>
+
+    <div>
+        @Html.LabelFor(m => m.Comments)
+        @Html.TextAreaFor(m => m.Comments, new { @class = "form-control" })
+    </div>
+
+    <button type="submit" class="btn btn-success mt-2">Submit Feedback</button>
+}
+
+<a asp-controller="Feedback" asp-action="List" class="btn btn-link">View Feedback</a>
+
+

@@ -1,0 +1,170 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\OneDrive\\Desktop\\assessment-nga\\Week4Day3_FeedBackPortal\\Week4Day3_Assignment\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{47E93428-9022-4D57-A048-4BB422275AF5}|Week4Day3_Assignment.csproj|c:\\users\\hp\\onedrive\\desktop\\assessment-nga\\week4day3_feedbackportal\\week4day3_assignment\\views\\feedback\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{47E93428-9022-4D57-A048-4BB422275AF5}|Week4Day3_Assignment.csproj|solutionrelative:views\\feedback\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47E93428-9022-4D57-A048-4BB422275AF5}|Week4Day3_Assignment.csproj|c:\\users\\hp\\onedrive\\desktop\\assessment-nga\\week4day3_feedbackportal\\week4day3_assignment\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{47E93428-9022-4D57-A048-4BB422275AF5}|Week4Day3_Assignment.csproj|solutionrelative:views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47E93428-9022-4D57-A048-4BB422275AF5}|Week4Day3_Assignment.csproj|c:\\users\\hp\\onedrive\\desktop\\assessment-nga\\week4day3_feedbackportal\\week4day3_assignment\\taghelpers\\startratingtaghelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47E93428-9022-4D57-A048-4BB422275AF5}|Week4Day3_Assignment.csproj|solutionrelative:taghelpers\\startratingtaghelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47E93428-9022-4D57-A048-4BB422275AF5}|Week4Day3_Assignment.csproj|c:\\users\\hp\\onedrive\\desktop\\assessment-nga\\week4day3_feedbackportal\\week4day3_assignment\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47E93428-9022-4D57-A048-4BB422275AF5}|Week4Day3_Assignment.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47E93428-9022-4D57-A048-4BB422275AF5}|Week4Day3_Assignment.csproj|c:\\users\\hp\\onedrive\\desktop\\assessment-nga\\week4day3_feedbackportal\\week4day3_assignment\\controllers\\feedbackcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47E93428-9022-4D57-A048-4BB422275AF5}|Week4Day3_Assignment.csproj|solutionrelative:controllers\\feedbackcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47E93428-9022-4D57-A048-4BB422275AF5}|Week4Day3_Assignment.csproj|c:\\users\\hp\\onedrive\\desktop\\assessment-nga\\week4day3_feedbackportal\\week4day3_assignment\\models\\feedback.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47E93428-9022-4D57-A048-4BB422275AF5}|Week4Day3_Assignment.csproj|solutionrelative:models\\feedback.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47E93428-9022-4D57-A048-4BB422275AF5}|Week4Day3_Assignment.csproj|c:\\users\\hp\\onedrive\\desktop\\assessment-nga\\week4day3_feedbackportal\\week4day3_assignment\\views\\feedback\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{47E93428-9022-4D57-A048-4BB422275AF5}|Week4Day3_Assignment.csproj|solutionrelative:views\\feedback\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47E93428-9022-4D57-A048-4BB422275AF5}|Week4Day3_Assignment.csproj|c:\\users\\hp\\onedrive\\desktop\\assessment-nga\\week4day3_feedbackportal\\week4day3_assignment\\helpers\\customehtmlhelpers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47E93428-9022-4D57-A048-4BB422275AF5}|Week4Day3_Assignment.csproj|solutionrelative:helpers\\customehtmlhelpers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47E93428-9022-4D57-A048-4BB422275AF5}|Week4Day3_Assignment.csproj|c:\\users\\hp\\onedrive\\desktop\\assessment-nga\\week4day3_feedbackportal\\week4day3_assignment\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{47E93428-9022-4D57-A048-4BB422275AF5}|Week4Day3_Assignment.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\assessment-nga\\Week4Day3_FeedBackPortal\\Week4Day3_Assignment\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\Desktop\\assessment-nga\\Week4Day3_FeedBackPortal\\Week4Day3_Assignment\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-20T15:35:05.058Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StartRatingTagHelper.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\assessment-nga\\Week4Day3_FeedBackPortal\\Week4Day3_Assignment\\TagHelpers\\StartRatingTagHelper.cs",
+              "RelativeDocumentMoniker": "TagHelpers\\StartRatingTagHelper.cs",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\Desktop\\assessment-nga\\Week4Day3_FeedBackPortal\\Week4Day3_Assignment\\TagHelpers\\StartRatingTagHelper.cs",
+              "RelativeToolTip": "TagHelpers\\StartRatingTagHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T14:32:05.782Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Feedback.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\assessment-nga\\Week4Day3_FeedBackPortal\\Week4Day3_Assignment\\Models\\Feedback.cs",
+              "RelativeDocumentMoniker": "Models\\Feedback.cs",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\Desktop\\assessment-nga\\Week4Day3_FeedBackPortal\\Week4Day3_Assignment\\Models\\Feedback.cs",
+              "RelativeToolTip": "Models\\Feedback.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T14:30:50.125Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\assessment-nga\\Week4Day3_FeedBackPortal\\Week4Day3_Assignment\\Views\\Feedback\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Feedback\\Index.cshtml",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\Desktop\\assessment-nga\\Week4Day3_FeedBackPortal\\Week4Day3_Assignment\\Views\\Feedback\\Index.cshtml*",
+              "RelativeToolTip": "Views\\Feedback\\Index.cshtml*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-20T14:28:26.94Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CustomeHtmlHelpers.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\assessment-nga\\Week4Day3_FeedBackPortal\\Week4Day3_Assignment\\Helpers\\CustomeHtmlHelpers.cs",
+              "RelativeDocumentMoniker": "Helpers\\CustomeHtmlHelpers.cs",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\Desktop\\assessment-nga\\Week4Day3_FeedBackPortal\\Week4Day3_Assignment\\Helpers\\CustomeHtmlHelpers.cs",
+              "RelativeToolTip": "Helpers\\CustomeHtmlHelpers.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T14:39:03.457Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\assessment-nga\\Week4Day3_FeedBackPortal\\Week4Day3_Assignment\\Views\\Feedback\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Feedback\\Create.cshtml",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\Desktop\\assessment-nga\\Week4Day3_FeedBackPortal\\Week4Day3_Assignment\\Views\\Feedback\\Create.cshtml",
+              "RelativeToolTip": "Views\\Feedback\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-20T14:34:57.917Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FeedbackController.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\assessment-nga\\Week4Day3_FeedBackPortal\\Week4Day3_Assignment\\Controllers\\FeedbackController.cs",
+              "RelativeDocumentMoniker": "Controllers\\FeedbackController.cs",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\Desktop\\assessment-nga\\Week4Day3_FeedBackPortal\\Week4Day3_Assignment\\Controllers\\FeedbackController.cs",
+              "RelativeToolTip": "Controllers\\FeedbackController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T14:29:24.745Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\assessment-nga\\Week4Day3_FeedBackPortal\\Week4Day3_Assignment\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\Desktop\\assessment-nga\\Week4Day3_FeedBackPortal\\Week4Day3_Assignment\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAACMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T14:41:24.902Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\assessment-nga\\Week4Day3_FeedBackPortal\\Week4Day3_Assignment\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\Desktop\\assessment-nga\\Week4Day3_FeedBackPortal\\Week4Day3_Assignment\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-20T14:50:26.571Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

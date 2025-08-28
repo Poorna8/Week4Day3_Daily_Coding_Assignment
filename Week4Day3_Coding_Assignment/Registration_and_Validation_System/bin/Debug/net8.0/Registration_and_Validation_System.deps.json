@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Registration_and_Validation_System/1.0.0": {
+        "runtime": {
+          "Registration_and_Validation_System.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Registration_and_Validation_System/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

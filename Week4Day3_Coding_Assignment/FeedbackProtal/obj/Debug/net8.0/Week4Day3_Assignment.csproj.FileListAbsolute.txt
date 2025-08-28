@@ -1,0 +1,129 @@
+C:\Users\HP\OneDrive\Desktop\assessment-nga\Week4Day3_FeedBackPortal\assignment\Week4Day3_Assignment\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\HP\OneDrive\Desktop\assessment-nga\Week4Day3_FeedBackPortal\assignment\Week4Day3_Assignment\bin\Debug\net8.0\appsettings.json
+C:\Users\HP\OneDrive\Desktop\assessment-nga\Week4Day3_FeedBackPortal\assignment\Week4Day3_Assignment\bin\Debug\net8.0\Week4Day3_Assignment.staticwebassets.runtime.json
+C:\Users\HP\OneDrive\Desktop\assessment-nga\Week4Day3_FeedBackPortal\assignment\Week4Day3_Assignment\bin\Debug\net8.0\Week4Day3_Assignment.staticwebassets.endpoints.json
+C:\Users\HP\OneDrive\Desktop\assessment-nga\Week4Day3_FeedBackPortal\assignment\Week4Day3_Assignment\bin\Debug\net8.0\Week4Day3_Assignment.exe
+C:\Users\HP\OneDrive\Desktop\assessment-nga\Week4Day3_FeedBackPortal\assignment\Week4Day3_Assignment\bin\Debug\net8.0\Week4Day3_Assignment.deps.json
+C:\Users\HP\OneDrive\Desktop\assessment-nga\Week4Day3_FeedBackPortal\assignment\Week4Day3_Assignment\bin\Debug\net8.0\Week4Day3_Assignment.runtimeconfig.json
+C:\Users\HP\OneDrive\Desktop\assessment-nga\Week4Day3_FeedBackPortal\assignment\Week4Day3_Assignment\bin\Debug\net8.0\Week4Day3_Assignment.dll
+C:\Users\HP\OneDrive\Desktop\assessment-nga\Week4Day3_FeedBackPortal\assignment\Week4Day3_Assignment\bin\Debug\net8.0\Week4Day3_Assignment.pdb
+C:\Users\HP\OneDrive\Desktop\assessment-nga\Week4Day3_FeedBackPortal\assignment\Week4Day3_Assignment\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\HP\OneDrive\Desktop\assessment-nga\Week4Day3_FeedBackPortal\assignment\Week4Day3_Assignment\obj\Debug\net8.0\Week4Day3_Assignment.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\OneDrive\Desktop\assessment-nga\Week4Day3_FeedBackPortal\assignment\Week4Day3_Assignment\obj\Debug\net8.0\Week4Day3_Assignment.AssemblyInfoInputs.cache
+C:\Users\HP\OneDrive\Desktop\assessment-nga\Week4Day3_FeedBackPortal\assignment\Week4Day3_Assignment\obj\Debug\net8.0\Week4Day3_Assignment.AssemblyInfo.cs
+C:\Users\HP\OneDrive\Desktop\assessment-nga\Week4Day3_FeedBackPortal\assignment\Week4Day3_Assignment\obj\Debug\net8.0\Week4Day3_Assignment.csproj.CoreCompileInputs.cache
+C:\Users\HP\OneDrive\Desktop\assessment-nga\Week4Day3_FeedBackPortal\assignment\Week4Day3_Assignment\obj\Debug\net8.0\Week4Day3_Assignment.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\HP\OneDrive\Desktop\assessment-nga\Week4Day3_FeedBackPortal\assignment\Week4Day3_Assignment\obj\Debug\net8.0\Week4Day3_Assignment.RazorAssemblyInfo.cache
+C:\Users\HP\OneDrive\Desktop\assessment-nga\Week4Day3_FeedBackPortal\assignment\Week4Day3_Assignment\obj\Debug\net8.0\Week4Day3_Assignment.RazorAssemblyInfo.cs
+C:\Users\HP\OneDrive\Desktop\assessment-nga\Week4Day3_FeedBackPortal\assignment\Week4Day3_Assignment\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\HP\OneDrive\Desktop\assessment-nga\Week4Day3_FeedBackPortal\assignment\Week4Day3_Assignment\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\HP\OneDrive\Desktop\assessment-nga\Week4Day3_FeedBackPortal\assignment\Week4Day3_Assignment\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\HP\OneDrive\Desktop\assessment-nga\Week4Day3_FeedBackPortal\assignment\Week4Day3_Assignment\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\HP\OneDrive\Desktop\assessment-nga\Week4Day3_FeedBackPortal\assignment\Week4Day3_Assignment\obj\Debug\net8.0\scopedcss\bundle\Week4Day3_Assignment.styles.css
+C:\Users\HP\OneDrive\Desktop\assessment-nga\Week4Day3_FeedBackPortal\assignment\Week4Day3_Assignment\obj\Debug\net8.0\scopedcss\projectbundle\Week4Day3_Assignment.bundle.scp.css
+C:\Users\HP\OneDrive\Desktop\assessment-nga\Week4Day3_FeedBackPortal\assignment\Week4Day3_Assignment\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\HP\OneDrive\Desktop\assessment-nga\Week4Day3_FeedBackPortal\assignment\Week4Day3_Assignment\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\HP\OneDrive\Desktop\assessment-nga\Week4Day3_FeedBackPortal\assignment\Week4Day3_Assignment\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\HP\OneDrive\Desktop\assessment-nga\Week4Day3_FeedBackPortal\assignment\Week4Day3_Assignment\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\HP\OneDrive\Desktop\assessment-nga\Week4Day3_FeedBackPortal\assignment\Week4Day3_Assignment\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\HP\OneDrive\Desktop\assessment-nga\Week4Day3_FeedBackPortal\assignment\Week4Day3_Assignment\obj\Debug\net8.0\Week4Day3_Assignment.dll
+C:\Users\HP\OneDrive\Desktop\assessment-nga\Week4Day3_FeedBackPortal\assignment\Week4Day3_Assignment\obj\Debug\net8.0\refint\Week4Day3_Assignment.dll
+C:\Users\HP\OneDrive\Desktop\assessment-nga\Week4Day3_FeedBackPortal\assignment\Week4Day3_Assignment\obj\Debug\net8.0\Week4Day3_Assignment.pdb
+C:\Users\HP\OneDrive\Desktop\assessment-nga\Week4Day3_FeedBackPortal\assignment\Week4Day3_Assignment\obj\Debug\net8.0\Week4Day3_Assignment.genruntimeconfig.cache
+C:\Users\HP\OneDrive\Desktop\assessment-nga\Week4Day3_FeedBackPortal\assignment\Week4Day3_Assignment\obj\Debug\net8.0\ref\Week4Day3_Assignment.dll
+C:\Users\HP\OneDrive\Desktop\assessment-nga\Week4Day3_FeedBackPortal\Week4Day3_Assignment\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\HP\OneDrive\Desktop\assessment-nga\Week4Day3_FeedBackPortal\Week4Day3_Assignment\bin\Debug\net8.0\appsettings.json
+C:\Users\HP\OneDrive\Desktop\assessment-nga\Week4Day3_FeedBackPortal\Week4Day3_Assignment\bin\Debug\net8.0\Week4Day3_Assignment.staticwebassets.endpoints.json
+C:\Users\HP\OneDrive\Desktop\assessment-nga\Week4Day3_FeedBackPortal\Week4Day3_Assignment\bin\Debug\net8.0\Week4Day3_Assignment.staticwebassets.runtime.json
+C:\Users\HP\OneDrive\Desktop\assessment-nga\Week4Day3_FeedBackPortal\Week4Day3_Assignment\bin\Debug\net8.0\Week4Day3_Assignment.exe
+C:\Users\HP\OneDrive\Desktop\assessment-nga\Week4Day3_FeedBackPortal\Week4Day3_Assignment\bin\Debug\net8.0\Week4Day3_Assignment.deps.json
+C:\Users\HP\OneDrive\Desktop\assessment-nga\Week4Day3_FeedBackPortal\Week4Day3_Assignment\bin\Debug\net8.0\Week4Day3_Assignment.runtimeconfig.json
+C:\Users\HP\OneDrive\Desktop\assessment-nga\Week4Day3_FeedBackPortal\Week4Day3_Assignment\bin\Debug\net8.0\Week4Day3_Assignment.dll
+C:\Users\HP\OneDrive\Desktop\assessment-nga\Week4Day3_FeedBackPortal\Week4Day3_Assignment\bin\Debug\net8.0\Week4Day3_Assignment.pdb
+C:\Users\HP\OneDrive\Desktop\assessment-nga\Week4Day3_FeedBackPortal\Week4Day3_Assignment\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\HP\OneDrive\Desktop\assessment-nga\Week4Day3_FeedBackPortal\Week4Day3_Assignment\obj\Debug\net8.0\Week4Day3_Assignment.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\OneDrive\Desktop\assessment-nga\Week4Day3_FeedBackPortal\Week4Day3_Assignment\obj\Debug\net8.0\Week4Day3_Assignment.AssemblyInfoInputs.cache
+C:\Users\HP\OneDrive\Desktop\assessment-nga\Week4Day3_FeedBackPortal\Week4Day3_Assignment\obj\Debug\net8.0\Week4Day3_Assignment.AssemblyInfo.cs
+C:\Users\HP\OneDrive\Desktop\assessment-nga\Week4Day3_FeedBackPortal\Week4Day3_Assignment\obj\Debug\net8.0\Week4Day3_Assignment.csproj.CoreCompileInputs.cache
+C:\Users\HP\OneDrive\Desktop\assessment-nga\Week4Day3_FeedBackPortal\Week4Day3_Assignment\obj\Debug\net8.0\Week4Day3_Assignment.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\HP\OneDrive\Desktop\assessment-nga\Week4Day3_FeedBackPortal\Week4Day3_Assignment\obj\Debug\net8.0\Week4Day3_Assignment.RazorAssemblyInfo.cache
+C:\Users\HP\OneDrive\Desktop\assessment-nga\Week4Day3_FeedBackPortal\Week4Day3_Assignment\obj\Debug\net8.0\Week4Day3_Assignment.RazorAssemblyInfo.cs
+C:\Users\HP\OneDrive\Desktop\assessment-nga\Week4Day3_FeedBackPortal\Week4Day3_Assignment\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\HP\OneDrive\Desktop\assessment-nga\Week4Day3_FeedBackPortal\Week4Day3_Assignment\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\HP\OneDrive\Desktop\assessment-nga\Week4Day3_FeedBackPortal\Week4Day3_Assignment\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\HP\OneDrive\Desktop\assessment-nga\Week4Day3_FeedBackPortal\Week4Day3_Assignment\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\HP\OneDrive\Desktop\assessment-nga\Week4Day3_FeedBackPortal\Week4Day3_Assignment\obj\Debug\net8.0\scopedcss\bundle\Week4Day3_Assignment.styles.css
+C:\Users\HP\OneDrive\Desktop\assessment-nga\Week4Day3_FeedBackPortal\Week4Day3_Assignment\obj\Debug\net8.0\scopedcss\projectbundle\Week4Day3_Assignment.bundle.scp.css
+C:\Users\HP\OneDrive\Desktop\assessment-nga\Week4Day3_FeedBackPortal\Week4Day3_Assignment\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\HP\OneDrive\Desktop\assessment-nga\Week4Day3_FeedBackPortal\Week4Day3_Assignment\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\HP\OneDrive\Desktop\assessment-nga\Week4Day3_FeedBackPortal\Week4Day3_Assignment\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\HP\OneDrive\Desktop\assessment-nga\Week4Day3_FeedBackPortal\Week4Day3_Assignment\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\HP\OneDrive\Desktop\assessment-nga\Week4Day3_FeedBackPortal\Week4Day3_Assignment\obj\Debug\net8.0\Week4Day3_Assignment.dll
+C:\Users\HP\OneDrive\Desktop\assessment-nga\Week4Day3_FeedBackPortal\Week4Day3_Assignment\obj\Debug\net8.0\refint\Week4Day3_Assignment.dll
+C:\Users\HP\OneDrive\Desktop\assessment-nga\Week4Day3_FeedBackPortal\Week4Day3_Assignment\obj\Debug\net8.0\Week4Day3_Assignment.pdb
+C:\Users\HP\OneDrive\Desktop\assessment-nga\Week4Day3_FeedBackPortal\Week4Day3_Assignment\obj\Debug\net8.0\Week4Day3_Assignment.genruntimeconfig.cache
+C:\Users\HP\OneDrive\Desktop\assessment-nga\Week4Day3_FeedBackPortal\Week4Day3_Assignment\obj\Debug\net8.0\ref\Week4Day3_Assignment.dll
+C:\Users\HP\OneDrive\Desktop\assessment-nga\Week4Day3_Assignment\FeedbackProtal\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\HP\OneDrive\Desktop\assessment-nga\Week4Day3_Assignment\FeedbackProtal\bin\Debug\net8.0\appsettings.json
+C:\Users\HP\OneDrive\Desktop\assessment-nga\Week4Day3_Assignment\FeedbackProtal\bin\Debug\net8.0\Week4Day3_Assignment.staticwebassets.endpoints.json
+C:\Users\HP\OneDrive\Desktop\assessment-nga\Week4Day3_Assignment\FeedbackProtal\bin\Debug\net8.0\Week4Day3_Assignment.staticwebassets.runtime.json
+C:\Users\HP\OneDrive\Desktop\assessment-nga\Week4Day3_Assignment\FeedbackProtal\bin\Debug\net8.0\Week4Day3_Assignment.exe
+C:\Users\HP\OneDrive\Desktop\assessment-nga\Week4Day3_Assignment\FeedbackProtal\bin\Debug\net8.0\Week4Day3_Assignment.deps.json
+C:\Users\HP\OneDrive\Desktop\assessment-nga\Week4Day3_Assignment\FeedbackProtal\bin\Debug\net8.0\Week4Day3_Assignment.runtimeconfig.json
+C:\Users\HP\OneDrive\Desktop\assessment-nga\Week4Day3_Assignment\FeedbackProtal\bin\Debug\net8.0\Week4Day3_Assignment.dll
+C:\Users\HP\OneDrive\Desktop\assessment-nga\Week4Day3_Assignment\FeedbackProtal\bin\Debug\net8.0\Week4Day3_Assignment.pdb
+C:\Users\HP\OneDrive\Desktop\assessment-nga\Week4Day3_Assignment\FeedbackProtal\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\HP\OneDrive\Desktop\assessment-nga\Week4Day3_Assignment\FeedbackProtal\obj\Debug\net8.0\Week4Day3_Assignment.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\OneDrive\Desktop\assessment-nga\Week4Day3_Assignment\FeedbackProtal\obj\Debug\net8.0\Week4Day3_Assignment.AssemblyInfoInputs.cache
+C:\Users\HP\OneDrive\Desktop\assessment-nga\Week4Day3_Assignment\FeedbackProtal\obj\Debug\net8.0\Week4Day3_Assignment.AssemblyInfo.cs
+C:\Users\HP\OneDrive\Desktop\assessment-nga\Week4Day3_Assignment\FeedbackProtal\obj\Debug\net8.0\Week4Day3_Assignment.csproj.CoreCompileInputs.cache
+C:\Users\HP\OneDrive\Desktop\assessment-nga\Week4Day3_Assignment\FeedbackProtal\obj\Debug\net8.0\Week4Day3_Assignment.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\HP\OneDrive\Desktop\assessment-nga\Week4Day3_Assignment\FeedbackProtal\obj\Debug\net8.0\Week4Day3_Assignment.RazorAssemblyInfo.cache
+C:\Users\HP\OneDrive\Desktop\assessment-nga\Week4Day3_Assignment\FeedbackProtal\obj\Debug\net8.0\Week4Day3_Assignment.RazorAssemblyInfo.cs
+C:\Users\HP\OneDrive\Desktop\assessment-nga\Week4Day3_Assignment\FeedbackProtal\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\HP\OneDrive\Desktop\assessment-nga\Week4Day3_Assignment\FeedbackProtal\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\HP\OneDrive\Desktop\assessment-nga\Week4Day3_Assignment\FeedbackProtal\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\HP\OneDrive\Desktop\assessment-nga\Week4Day3_Assignment\FeedbackProtal\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\HP\OneDrive\Desktop\assessment-nga\Week4Day3_Assignment\FeedbackProtal\obj\Debug\net8.0\scopedcss\bundle\Week4Day3_Assignment.styles.css
+C:\Users\HP\OneDrive\Desktop\assessment-nga\Week4Day3_Assignment\FeedbackProtal\obj\Debug\net8.0\scopedcss\projectbundle\Week4Day3_Assignment.bundle.scp.css
+C:\Users\HP\OneDrive\Desktop\assessment-nga\Week4Day3_Assignment\FeedbackProtal\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\HP\OneDrive\Desktop\assessment-nga\Week4Day3_Assignment\FeedbackProtal\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\HP\OneDrive\Desktop\assessment-nga\Week4Day3_Assignment\FeedbackProtal\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\HP\OneDrive\Desktop\assessment-nga\Week4Day3_Assignment\FeedbackProtal\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\HP\OneDrive\Desktop\assessment-nga\Week4Day3_Assignment\FeedbackProtal\obj\Debug\net8.0\Week4Day3_Assignment.dll
+C:\Users\HP\OneDrive\Desktop\assessment-nga\Week4Day3_Assignment\FeedbackProtal\obj\Debug\net8.0\refint\Week4Day3_Assignment.dll
+C:\Users\HP\OneDrive\Desktop\assessment-nga\Week4Day3_Assignment\FeedbackProtal\obj\Debug\net8.0\Week4Day3_Assignment.pdb
+C:\Users\HP\OneDrive\Desktop\assessment-nga\Week4Day3_Assignment\FeedbackProtal\obj\Debug\net8.0\Week4Day3_Assignment.genruntimeconfig.cache
+C:\Users\HP\OneDrive\Desktop\assessment-nga\Week4Day3_Assignment\FeedbackProtal\obj\Debug\net8.0\ref\Week4Day3_Assignment.dll
+C:\Users\poorn\Downloads\Week4Day3_Assignment (1)\Week4Day3_Assignment\FeedbackProtal\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\poorn\Downloads\Week4Day3_Assignment (1)\Week4Day3_Assignment\FeedbackProtal\bin\Debug\net8.0\appsettings.json
+C:\Users\poorn\Downloads\Week4Day3_Assignment (1)\Week4Day3_Assignment\FeedbackProtal\bin\Debug\net8.0\Week4Day3_Assignment.staticwebassets.runtime.json
+C:\Users\poorn\Downloads\Week4Day3_Assignment (1)\Week4Day3_Assignment\FeedbackProtal\bin\Debug\net8.0\Week4Day3_Assignment.staticwebassets.endpoints.json
+C:\Users\poorn\Downloads\Week4Day3_Assignment (1)\Week4Day3_Assignment\FeedbackProtal\bin\Debug\net8.0\Week4Day3_Assignment.exe
+C:\Users\poorn\Downloads\Week4Day3_Assignment (1)\Week4Day3_Assignment\FeedbackProtal\bin\Debug\net8.0\Week4Day3_Assignment.deps.json
+C:\Users\poorn\Downloads\Week4Day3_Assignment (1)\Week4Day3_Assignment\FeedbackProtal\bin\Debug\net8.0\Week4Day3_Assignment.runtimeconfig.json
+C:\Users\poorn\Downloads\Week4Day3_Assignment (1)\Week4Day3_Assignment\FeedbackProtal\bin\Debug\net8.0\Week4Day3_Assignment.dll
+C:\Users\poorn\Downloads\Week4Day3_Assignment (1)\Week4Day3_Assignment\FeedbackProtal\bin\Debug\net8.0\Week4Day3_Assignment.pdb
+C:\Users\poorn\Downloads\Week4Day3_Assignment (1)\Week4Day3_Assignment\FeedbackProtal\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\poorn\Downloads\Week4Day3_Assignment (1)\Week4Day3_Assignment\FeedbackProtal\obj\Debug\net8.0\Week4Day3_Assignment.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\poorn\Downloads\Week4Day3_Assignment (1)\Week4Day3_Assignment\FeedbackProtal\obj\Debug\net8.0\Week4Day3_Assignment.AssemblyInfoInputs.cache
+C:\Users\poorn\Downloads\Week4Day3_Assignment (1)\Week4Day3_Assignment\FeedbackProtal\obj\Debug\net8.0\Week4Day3_Assignment.AssemblyInfo.cs
+C:\Users\poorn\Downloads\Week4Day3_Assignment (1)\Week4Day3_Assignment\FeedbackProtal\obj\Debug\net8.0\Week4Day3_Assignment.csproj.CoreCompileInputs.cache
+C:\Users\poorn\Downloads\Week4Day3_Assignment (1)\Week4Day3_Assignment\FeedbackProtal\obj\Debug\net8.0\Week4Day3_Assignment.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\poorn\Downloads\Week4Day3_Assignment (1)\Week4Day3_Assignment\FeedbackProtal\obj\Debug\net8.0\Week4Day3_Assignment.RazorAssemblyInfo.cache
+C:\Users\poorn\Downloads\Week4Day3_Assignment (1)\Week4Day3_Assignment\FeedbackProtal\obj\Debug\net8.0\Week4Day3_Assignment.RazorAssemblyInfo.cs
+C:\Users\poorn\Downloads\Week4Day3_Assignment (1)\Week4Day3_Assignment\FeedbackProtal\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\poorn\Downloads\Week4Day3_Assignment (1)\Week4Day3_Assignment\FeedbackProtal\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\poorn\Downloads\Week4Day3_Assignment (1)\Week4Day3_Assignment\FeedbackProtal\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\poorn\Downloads\Week4Day3_Assignment (1)\Week4Day3_Assignment\FeedbackProtal\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\poorn\Downloads\Week4Day3_Assignment (1)\Week4Day3_Assignment\FeedbackProtal\obj\Debug\net8.0\scopedcss\bundle\Week4Day3_Assignment.styles.css
+C:\Users\poorn\Downloads\Week4Day3_Assignment (1)\Week4Day3_Assignment\FeedbackProtal\obj\Debug\net8.0\scopedcss\projectbundle\Week4Day3_Assignment.bundle.scp.css
+C:\Users\poorn\Downloads\Week4Day3_Assignment (1)\Week4Day3_Assignment\FeedbackProtal\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\poorn\Downloads\Week4Day3_Assignment (1)\Week4Day3_Assignment\FeedbackProtal\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\poorn\Downloads\Week4Day3_Assignment (1)\Week4Day3_Assignment\FeedbackProtal\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\poorn\Downloads\Week4Day3_Assignment (1)\Week4Day3_Assignment\FeedbackProtal\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\poorn\Downloads\Week4Day3_Assignment (1)\Week4Day3_Assignment\FeedbackProtal\obj\Debug\net8.0\Week4Day3_Assignment.dll
+C:\Users\poorn\Downloads\Week4Day3_Assignment (1)\Week4Day3_Assignment\FeedbackProtal\obj\Debug\net8.0\refint\Week4Day3_Assignment.dll
+C:\Users\poorn\Downloads\Week4Day3_Assignment (1)\Week4Day3_Assignment\FeedbackProtal\obj\Debug\net8.0\Week4Day3_Assignment.pdb
+C:\Users\poorn\Downloads\Week4Day3_Assignment (1)\Week4Day3_Assignment\FeedbackProtal\obj\Debug\net8.0\Week4Day3_Assignment.genruntimeconfig.cache
+C:\Users\poorn\Downloads\Week4Day3_Assignment (1)\Week4Day3_Assignment\FeedbackProtal\obj\Debug\net8.0\ref\Week4Day3_Assignment.dll

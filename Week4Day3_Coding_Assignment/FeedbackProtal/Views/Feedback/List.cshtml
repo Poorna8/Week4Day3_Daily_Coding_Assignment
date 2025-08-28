@@ -1,0 +1,23 @@
+@model IEnumerable<FeedbackProtal.Models.Feedback>
+
+
+<h2>Customer Feedbacks</h2>
+<table class="table table-bordered">
+    <tr>
+        <th>Name</th>
+        <th>Email</th>
+        <th>Rating</th>
+        <th>Comments</th>
+    </tr>
+    @foreach (var item in Model)
+    {
+        <tr>
+            <td>@item.Name</td>
+            <td>@item.Email</td>
+            <td id="star-rating">@Html.Raw(new string('★', item.Rating) + new string('☆', 5 - item.Rating))</td>
+            <td>@item.Comments</td>
+        </tr>
+    }
+</table>
+
+<a asp-controller="Feedback" asp-action="Create" class="btn btn-primary">Add New Feedback</a>

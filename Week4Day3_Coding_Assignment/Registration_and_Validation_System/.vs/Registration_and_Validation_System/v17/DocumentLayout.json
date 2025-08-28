@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\OneDrive\\Desktop\\assessment-nga\\Week4Day3_RegistrationSystem\\Registration_and_Validation_System\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{288D732C-B2C3-4CCA-BFA5-A7D878C6B4E8}|Registration_and_Validation_System.csproj|c:\\users\\hp\\onedrive\\desktop\\assessment-nga\\week4day3_registrationsystem\\registration_and_validation_system\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{288D732C-B2C3-4CCA-BFA5-A7D878C6B4E8}|Registration_and_Validation_System.csproj|solutionrelative:controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{288D732C-B2C3-4CCA-BFA5-A7D878C6B4E8}|Registration_and_Validation_System.csproj|c:\\users\\hp\\onedrive\\desktop\\assessment-nga\\week4day3_registrationsystem\\registration_and_validation_system\\views\\account\\success.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{288D732C-B2C3-4CCA-BFA5-A7D878C6B4E8}|Registration_and_Validation_System.csproj|solutionrelative:views\\account\\success.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{288D732C-B2C3-4CCA-BFA5-A7D878C6B4E8}|Registration_and_Validation_System.csproj|c:\\users\\hp\\onedrive\\desktop\\assessment-nga\\week4day3_registrationsystem\\registration_and_validation_system\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{288D732C-B2C3-4CCA-BFA5-A7D878C6B4E8}|Registration_and_Validation_System.csproj|solutionrelative:views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{288D732C-B2C3-4CCA-BFA5-A7D878C6B4E8}|Registration_and_Validation_System.csproj|c:\\users\\hp\\onedrive\\desktop\\assessment-nga\\week4day3_registrationsystem\\registration_and_validation_system\\models\\userregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{288D732C-B2C3-4CCA-BFA5-A7D878C6B4E8}|Registration_and_Validation_System.csproj|solutionrelative:models\\userregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\assessment-nga\\Week4Day3_RegistrationSystem\\Registration_and_Validation_System\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\Desktop\\assessment-nga\\Week4Day3_RegistrationSystem\\Registration_and_Validation_System\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "Controllers\\AccountController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T15:20:19.324Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "success.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\assessment-nga\\Week4Day3_RegistrationSystem\\Registration_and_Validation_System\\Views\\Account\\success.cshtml",
+              "RelativeDocumentMoniker": "Views\\Account\\success.cshtml",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\Desktop\\assessment-nga\\Week4Day3_RegistrationSystem\\Registration_and_Validation_System\\Views\\Account\\success.cshtml",
+              "RelativeToolTip": "Views\\Account\\success.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-20T15:19:16.445Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\assessment-nga\\Week4Day3_RegistrationSystem\\Registration_and_Validation_System\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "Views\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\Desktop\\assessment-nga\\Week4Day3_RegistrationSystem\\Registration_and_Validation_System\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-20T15:17:51.271Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UserRegistration.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\assessment-nga\\Week4Day3_RegistrationSystem\\Registration_and_Validation_System\\Models\\UserRegistration.cs",
+              "RelativeDocumentMoniker": "Models\\UserRegistration.cs",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\Desktop\\assessment-nga\\Week4Day3_RegistrationSystem\\Registration_and_Validation_System\\Models\\UserRegistration.cs",
+              "RelativeToolTip": "Models\\UserRegistration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T15:16:09.588Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
